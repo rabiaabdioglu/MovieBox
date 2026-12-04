@@ -1,5 +1,29 @@
 # MovieBox
 
+SwiftUI movie app built as a study case to practice MVVM and networking. Users can sign up, log in, browse movies, like or unlike them, and view and update their profile.
+
+## Features
+| Feature | Status |
+|---|---|
+| Sign up and log in | ✔ Done |
+| Token-based session management | ✔ Done |
+| Movie list and movie details | ✔ Done |
+| Like / unlike a movie, list liked movies | ✔ Done |
+| Update user profile | ✔ Done |
+
+## Tech
+SwiftUI · MVVM · URLSession · Combine · SwiftData · SDWebImageSwiftUI
+
+## Architecture
+- **Model:** `User`, `Movie` structs for the API data
+- **ViewModel:** `AuthViewModel`, `MovieViewModel`, `UserViewModel`
+- **View:** login, register, movie list, movie detail and profile screens
+- **Service:** `AuthService`, `MovieService`, `UserService` for network calls
+
+---
+
+# Türkçe
+
 MovieBox, SwiftUI kullanılarak geliştirilen, kullanıcıların film beğenip beğenmedikleri bir film uygulamasıdır. Kullanıcılar kayıt olabilir, giriş yapabilir, film listesine ulaşabilir, filmleri beğenebilir veya beğenmekten vazgeçebilirler. Ayrıca kendi profil bilgilerini görüntüleyip güncelleyebilirler.
 
 ---
